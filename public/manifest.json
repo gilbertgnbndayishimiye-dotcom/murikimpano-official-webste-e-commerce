@@ -1,0 +1,21 @@
+{
+  "name": "Murikimpano Innovation Hub",
+  "short_name": "Murikimpano",
+  "description": "Enterprise-level e-commerce platform for innovation, technology, and digital solutions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6F00",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/mih/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/mih/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
